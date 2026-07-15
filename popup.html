@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Color Picker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-swatch" id="brandSwatch"></div>
+        <div>
+          <h1>Color Picker</h1>
+          <p class="subtitle">Sample any pixel on the page</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <button id="eyedropperBtn" class="eyedropper-btn">
+        <span class="eyedropper-ring"></span>
+        <span class="eyedropper-icon">💧</span>
+        <span class="eyedropper-label">Pick a color</span>
+      </button>
+
+      <p id="statusMsg" class="status-msg"></p>
+
+      <section class="current-color" id="currentColorSection">
+        <div class="preview-swatch" id="previewSwatch"></div>
+        <div class="formats">
+          <div class="format-row">
+            <span class="format-label">HEX</span>
+            <span class="format-value" id="hexValue">—</span>
+            <button class="copy-chip" data-format="hex">Copy</button>
+          </div>
+          <div class="format-row">
+            <span class="format-label">RGB</span>
+            <span class="format-value" id="rgbValue">—</span>
+            <button class="copy-chip" data-format="rgb">Copy</button>
+          </div>
+          <div class="format-row">
+            <span class="format-label">HSL</span>
+            <span class="format-value" id="hslValue">—</span>
+            <button class="copy-chip" data-format="hsl">Copy</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="history-section">
+        <div class="history-header">
+          <h2>History</h2>
+          <span class="history-count" id="historyCount">0 / 10</span>
+        </div>
+        <div class="history-grid" id="historyGrid">
+          <!-- populated by popup.js -->
+        </div>
+        <div class="history-actions">
+          <button id="exportBtn" class="ghost-btn">Export JSON</button>
+          <button id="clearBtn" class="ghost-btn danger">Clear history</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

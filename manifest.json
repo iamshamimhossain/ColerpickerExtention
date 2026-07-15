@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Eyedropper Color Picker",
+  "version": "1.0.0",
+  "description": "Pick any color from a webpage with the EyeDropper tool, auto-copy it as HEX/RGB/HSL, and keep a history of your last 10 colors with JSON export.",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Color Picker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
